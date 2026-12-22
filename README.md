@@ -4,6 +4,26 @@ Template komunitas untuk skripsi sarjana Fakultas Teknologi Maju dan Multidisipl
 
 [Lihat PDF contoh](contoh.pdf) · [Unduh ZIP](https://github.com/sahikjaman/skripsi-ftmm-unair-typst/archive/refs/heads/main.zip)
 
+## Baru pertama kali memakai template?
+
+Untuk menulis tanpa AI, langsung ikuti [langkah penyiapan](#mulai-menulis). Untuk pendampingan, buka **folder yang berisi `main.typ`** sebagai proyek di Codex. Lima skill sudah disertakan di [`.agents/skills`](.agents/skills). Skill berisi petunjuk kerja untuk asisten AI. Typst tetap bisa membuat PDF tanpa skill.
+
+Mulai dengan menyalin pesan ini ke percakapan proyek.
+
+> $ftmm-skripsi Saya baru punya topik tentang waktu tunggu laboratorium dan data jam kedatangan. Data apa yang masih kurang? Beri saya satu tugas untuk hari ini.
+
+Asisten seharusnya menanyakan waktu mulai layanan. Jam kedatangan saja belum cukup untuk menghitung waktu tunggu. Ganti topik dan data contoh sesuai penelitianmu.
+
+| Saya ingin… | Contoh pesan yang bisa disalin |
+| --- | --- |
+| Menyiapkan bimbingan | `$ftmm-skripsi Petakan rumusan masalah Bab I ke metode Bab III. Buat dua pertanyaan untuk dosen.` |
+| Mencari referensi | `$ftmm-pustaka Cari tiga studi waktu tunggu laboratorium. Pisahkan sumber yang baru dibaca abstraknya.` |
+| Memeriksa tulisan | `$academic-writing-skill Tandai kalimat ambigu di bab/01.typ. Berikan alasan tanpa mengubah berkas.` |
+| Menguji kesimpulan | `$paper-review-skill Cocokkan Bab V dengan tabel Bab IV dan data lampiran. Tunjukkan hitungannya.` |
+| Memeriksa format | `$ftmm-typst Periksa main.typ dan pembatas.typ sebelum dicetak. Urutkan masalah dari yang paling penting.` |
+
+Jika skill belum muncul, buka sesi baru di folder proyek dan pastikan folder tersembunyi `.agents` ikut tersalin. Pada asisten lain yang bisa membaca berkas, gunakan pesan seperti “Baca .agents/skills/paper-review-skill/SKILL.md lalu telaah Bab IV saya.” Di editor Typst saja, buka berkas tersebut sebagai daftar periksa. [Panduan lengkap dan contoh hasil](PANDUAN-SKILL.md).
+
 ## Mulai menulis
 
 1. Klik **Use this template** dan buat repositori **privat**, atau unduh dan ekstrak ZIP. Hindari mengunggah NIM, tanda tangan, dan data penelitian ke repositori publik.

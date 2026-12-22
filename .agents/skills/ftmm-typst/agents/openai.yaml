@@ -1,0 +1,4 @@
+interface:
+  display_name: "Pemeriksaan Typst FTMM"
+  short_description: "Periksa format, nomor, dan kesiapan cetak"
+  default_prompt: "Gunakan $ftmm-typst untuk memeriksa kesiapan cetak main.typ."

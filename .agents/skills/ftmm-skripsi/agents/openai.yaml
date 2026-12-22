@@ -1,0 +1,4 @@
+interface:
+  display_name: "Mulai Skripsi FTMM"
+  short_description: "Petakan bab dan siapkan bahan bimbingan"
+  default_prompt: "Gunakan $ftmm-skripsi untuk memetakan bagian yang perlu saya isi lebih dahulu."

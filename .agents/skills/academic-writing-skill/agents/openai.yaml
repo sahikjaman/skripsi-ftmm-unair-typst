@@ -1,0 +1,4 @@
+interface:
+  display_name: "Bahasa Akademik"
+  short_description: "Tinjau bahasa Indonesia dan abstrak dua bahasa"
+  default_prompt: "Gunakan $academic-writing-skill untuk memeriksa dua paragraf Bab I tanpa mengganti makna."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Penelusuran Pustaka"
+  short_description: "Cari sumber, periksa DOI dan audit sitasi"
+  default_prompt: "Gunakan $ftmm-pustaka untuk mengaudit pustaka.bib dan sitasi Bab II."

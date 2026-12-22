@@ -1,0 +1,4 @@
+interface:
+  display_name: "Telaah Skripsi dan Artikel"
+  short_description: "Uji klaim, metode, dan dukungan bukti"
+  default_prompt: "Gunakan $paper-review-skill untuk menguji apakah Bab V didukung oleh Bab IV."
