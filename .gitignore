@@ -1,0 +1,9 @@
+*.pdf
+!contoh.pdf
+*.png
+*.jpg
+*.jpeg
+*.svg
+.vscode/
+.DS_Store
+Thumbs.db
