@@ -1,0 +1,4 @@
+interface:
+  display_name: "Penelusuran Mendalam"
+  short_description: "Telusuri artikel dan simpan jejak verifikasi"
+  default_prompt: "Gunakan $deep-literature-search untuk menelusuri literatur dari dua indeks dan mencatat bukti."

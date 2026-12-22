@@ -36,17 +36,46 @@ Kode keluar 1 berarti ada catatan atau direktori kerja keliru. Kode 0 berarti pe
 ## Batas penggunaan
 
 - Ketentuan orisinalitas FTMM 2025 memuat klausul tentang bantuan AI. Konfirmasikan batas penggunaan kepada prodi sebelum memakai asisten. Jika bantuan AI tidak diizinkan, gunakan daftar periksa manual. Jangan menyalin jawaban sebagai karya sendiri atau menandatangani pernyataan yang tidak sesuai fakta.
-- Pencarian daring bergantung pada alat asisten. Tanpa akses, minta daftar kueri dan gunakan portal perpustakaan. Jika sudah tersedia, paper-search-mcp dapat membantu pencarian. Tidak ada server yang dipasang otomatis. Jangan simpan kredensial di proyek.
+- Pencarian daring bergantung pada alat asisten. Tanpa akses, minta daftar kueri dan gunakan portal perpustakaan. Tidak ada server yang dipasang otomatis. Jangan simpan kredensial di proyek.
 - Untuk salinan lama, salin folder `.agents/skills` dari template ini ke proyekmu. Jika ada nama skill yang sama, bandingkan isinya sebelum menggabungkan. Tidak perlu menimpa berkas bab atau data mahasiswa.
 
-## Asal pendekatan
+## Gunakan satu koordinator
 
-Petunjuk ditulis khusus untuk struktur template FTMM 2025. Rujukan berikut membantu menentukan cakupan. Aturan kampus lain tidak dijadikan persyaratan FTMM.
+Ketik `$ftmm Saya ingin meneliti prediksi banjir. Saya memiliki data curah hujan bulanan. Apa yang harus saya periksa dulu?` Asisten perlu memeriksa ketersediaan catatan kejadian banjir, lokasi, periode dan kapan prediksi dibuat sebelum menyarankan model. Jika proyek dibuka pada aplikasi yang membaca AGENTS.md, pertanyaan biasa juga dapat dipakai. Pemilihan skill bergantung pada dukungan aplikasi.
 
-- [ITS-Typst/skills](https://github.com/ITS-Typst/skills) untuk pembagian tugas struktur bab, bahasa dan sitasi.
-- [nothinx/naskah-id](https://github.com/nothinx/naskah-id) untuk penyuntingan bahasa Indonesia yang menjaga maksud penulis.
-- [HKUSTDial/Supervisor-Skills](https://github.com/HKUSTDial/Supervisor-Skills) untuk evaluasi ide, metode dan telaah sebelum pengumpulan.
-- [matkumatmat/very-deep-search](https://github.com/matkumatmat/very-deep-search) untuk pemisahan pencarian kandidat dan verifikasi bukti.
-- [openags/paper-search-mcp](https://github.com/openags/paper-search-mcp) sebagai pilihan alat pencarian lintas sumber.
+| Kapan digunakan | Contoh pesan |
+| --- | --- |
+| [Kelayakan Ide](.agents/skills/research-idea-evaluator/SKILL.md) | `$research-idea-evaluator Bandingkan dua ide berdasarkan data saya.` |
+| [Penelusuran Mendalam](.agents/skills/deep-literature-search/SKILL.md) | `$deep-literature-search Telusuri literatur waktu tunggu dari dua indeks dan catat buktinya.` |
+| [Rancangan Penelitian](.agents/skills/research-methodology/SKILL.md) | `$research-methodology Uji rancangan Bab III dan potensi bias.` |
+| [Celah Penelitian](.agents/skills/research-gap-analysis/SKILL.md) | `$research-gap-analysis Periksa apakah celah Bab II didukung bukti.` |
+| [Visualisasi Ilmiah](.agents/skills/scientific-visualization/SKILL.md) | `$scientific-visualization Nilai visual yang tepat untuk hasil Bab IV.` |
+| [Integritas Sitasi](.agents/skills/citation-integrity/SKILL.md) | `$citation-integrity Uji apakah setiap kutipan mendukung klaim.` |
+| [Latihan Sidang](.agents/skills/thesis-defense/SKILL.md) | `$thesis-defense Mulai latihan sidang satu pertanyaan per giliran.` |
 
-Dua nama `academic-writing-skill` dan `paper-review-skill` merujuk pada adaptasi lokal di proyek ini. Kelima skill dapat dibaca secara mandiri tanpa mengunduh repositori rujukan.
+## Pencarian artikel
+
+**Tanpa instalasi tambahan** gunakan Python 3.9+ di folder proyek dan koneksi internet.
+
+```sh
+python alat/pustaka.py "Little proof queuing formula" --batas 3
+```
+
+Gunakan hanya kata kunci publik. Alat mengirim kueri dan DOI ke Crossref dan OpenAlex. Batas 1?10 berlaku per indeks. Hasil digabung berdasarkan DOI, lalu judul dan tahun diperiksa silang. Satu indeks dapat gagal karena jaringan atau pembatasan layanan. Lihat kolom `galat` dan status setiap rekaman sebelum menarik kesimpulan.
+
+Setiap pemanggilan terminal membuat catatan JSON baru di `bukti-lokal/` yang diabaikan Git. Catatan mencakup waktu, kueri, rekaman dan status metadata. Buka publikasi asli untuk memeriksa penulis, isi dan status koreksi. Salin baris berikut ke catatan lokal untuk setiap artikel yang sudah dibaca.
+
+| DOI atau URL | Halaman atau tabel | Klaim | Bukti pendukung dan batasan | Keputusan |
+| --- | --- | --- | --- | --- |
+| ? | ? | ? | ? | Terima, tolak atau periksa lagi |
+
+### Pilihan untuk Codex dengan MCP
+
+MCP memungkinkan asisten memanggil alat pencarian. Langkah ini opsional. Dengan Python 3.11, uv dan Codex CLI di folder proyek, jalankan perintah PowerShell berikut untuk mendaftarkan alat pada akun lokal. Gunakan hanya pada salinan kode tepercaya. Pendaftaran berlaku lintas proyek pada klien tersebut.
+
+```powershell
+$server = (Resolve-Path ./alat/server.py).Path
+codex mcp add ftmm-pustaka -- uv run --no-project --python 3.11 --with mcp==2.4.0 python $server
+```
+
+Mulai sesi baru dan minta asisten memanggil `cari_pustaka` dengan kata kunci publik. Mode MCP mengembalikan hasil ke percakapan tanpa membuat berkas. Untuk menyimpan bukti otomatis gunakan cara terminal. Untuk melepas pendaftaran jalankan `codex mcp remove ftmm-pustaka`. Jika aplikasi tidak mendukung MCP, semua skill tetap bisa dibaca manual.

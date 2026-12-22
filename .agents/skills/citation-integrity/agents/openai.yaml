@@ -1,0 +1,4 @@
+interface:
+  display_name: "Integritas Sitasi"
+  short_description: "Telusuri kutipan dan periksa dukungan sumber"
+  default_prompt: "Gunakan $citation-integrity untuk menguji apakah setiap kutipan mendukung klaim."

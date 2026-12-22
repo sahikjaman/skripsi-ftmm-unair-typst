@@ -1,0 +1,4 @@
+interface:
+  display_name: "Visualisasi Ilmiah"
+  short_description: "Pilih dan periksa grafik, tabel dan diagram"
+  default_prompt: "Gunakan $scientific-visualization untuk menilai visual yang tepat untuk hasil Bab IV."

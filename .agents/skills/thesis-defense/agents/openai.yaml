@@ -1,0 +1,4 @@
+interface:
+  display_name: "Latihan Sidang"
+  short_description: "Simulasikan tanya jawab dan catat revisi"
+  default_prompt: "Gunakan $thesis-defense untuk memulai latihan sidang satu pertanyaan per giliran."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Celah Penelitian"
+  short_description: "Uji kebaruan terhadap studi paling dekat"
+  default_prompt: "Gunakan $research-gap-analysis untuk memeriksa apakah celah Bab II didukung bukti."

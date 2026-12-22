@@ -1,0 +1,4 @@
+interface:
+  display_name: "Rancangan Penelitian"
+  short_description: "Pilih metode dan rancang uji yang dapat diulang"
+  default_prompt: "Gunakan $research-methodology untuk menguji rancangan Bab III dan potensi bias."

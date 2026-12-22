@@ -18,3 +18,7 @@ Baca README.md, data.typ, main.typ dan bagian bab terkait di proyek aktif. Bedak
 4. Akhiri dengan satu pekerjaan yang bisa diselesaikan hari ini, berkas tujuan, tanda selesai, dan dua pertanyaan untuk dosen. Untuk permintaan bimbingan, tambahkan keputusan sebelumnya, kemajuan dan hambatan.
 
 Jika perlu, arahkan ke $ftmm-pustaka untuk sumber, $academic-writing-skill untuk bahasa, $paper-review-skill untuk argumen, atau $ftmm-typst untuk cetak. Jangan mengeksekusi semuanya secara otomatis. Jaga data mahasiswa tetap lokal. Hormati ketentuan orisinalitas di pendahulu.typ. Jangan mengisi hasil, membuat naskah siap diklaim sebagai karya sendiri atau menyatakan kepatuhan atas nama penulis.
+
+## Pemeriksaan proposal sebelum seminar
+
+Cek Bab I?III tanpa mewajibkan hasil. Pastikan judul sesuai objek dan ruang lingkup, masalah punya ukuran keberhasilan, tinjauan pustaka membandingkan studi terdekat, dan alur metode menunjukkan masukan serta keluaran. Periksa jadwal dari pengumpulan data hingga analisis, kebutuhan anggaran bila relevan, akses dan izin. Jangan menganggap sampul dan pengesahan skripsi otomatis berlaku untuk proposal. Laporkan butir siap, perlu konfirmasi dan penghambat seminar.

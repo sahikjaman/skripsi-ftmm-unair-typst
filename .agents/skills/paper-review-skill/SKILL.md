@@ -14,3 +14,7 @@ Tentukan objek telaah dari permintaan. Untuk artikel baca berkas yang diberikan.
 - Cari bukti yang bertentangan, perubahan definisi, simpulan di luar cakupan dan alternatif penjelasan. Bedakan “belum dilaporkan” dari “tidak dilakukan”.
 
 Sajikan masalah paling berpengaruh lebih dahulu. Untuk setiap temuan beri tingkat dampak, lokasi spesifik, bukti, konsekuensi, tindakan dan cara memeriksa perbaikan. Akhiri dengan satu kekuatan yang terbukti dan dua pertanyaan penguji. Jangan membuat skor kelulusan, hasil penelitian, nomor halaman atau kritik tanpa dasar.
+
+## Uji balik sebelum memberi rekomendasi
+
+Lakukan dua pembacaan terpisah. Pertama, rekonstruksi versi terkuat argumen penulis. Kedua, cari contoh tandingan dan alternatif penjelasan. Untuk studi perbandingan, periksa apakah semua metode memakai data, metrik dan anggaran yang sebanding. Untuk tiap masalah bedakan perbaikan pelaporan dari kebutuhan analisis atau data baru. Saat meninjau revisi, pasangkan komentar lama dengan perubahan dan putuskan selesai, sebagian atau belum berdasarkan bukti. Gunakan ../thesis-defense/SKILL.md bila pengguna ingin latihan interaktif.

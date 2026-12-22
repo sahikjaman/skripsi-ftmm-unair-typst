@@ -1,0 +1,4 @@
+interface:
+  display_name: "Pendamping FTMM"
+  short_description: "Pilih langkah skripsi sesuai kebutuhan"
+  default_prompt: "Gunakan $ftmm untuk menentukan langkah dari topik dan data saya."

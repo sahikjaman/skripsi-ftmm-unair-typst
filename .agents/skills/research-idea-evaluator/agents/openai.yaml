@@ -1,0 +1,4 @@
+interface:
+  display_name: "Kelayakan Ide"
+  short_description: "Bandingkan ide, data, waktu dan risiko"
+  default_prompt: "Gunakan $research-idea-evaluator untuk membandingkan dua ide berdasarkan data saya."

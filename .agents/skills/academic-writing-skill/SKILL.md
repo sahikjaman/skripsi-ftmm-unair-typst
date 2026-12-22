@@ -13,3 +13,16 @@ Baca bagian yang diminta dan konteks terdekat. Jika teks belum ada, minta bahan 
 4. Untuk abstrak, hitung kata isi tiap bahasa secara terpisah tanpa judul, identitas atau kata kunci. Periksa 150–250 kata, tanpa kutipan, maksimal lima kata kunci, serta kesetaraan tujuan, metode, sampel, hasil numerik dan kesimpulan. Tandai contoh bawaan sebagai belum diisi. Saat menaksir jumlah kata jelaskan batas hitungnya.
 
 Laporkan lokasi, potongan singkat, masalah, usul perbaikan dan alasan. Pisahkan koreksi pasti dari keputusan penulis. Jika mengedit, bandingkan perubahan dengan sumber dan kompilasi ulang jika tersedia.
+
+## Daftar periksa bahasa
+
+| Gejala | Pemeriksaan |
+| --- | --- |
+| Subjek hilang | Pada ?Dalam penelitian ini menunjukkan?, tentukan siapa atau apa yang menunjukkan hasil sebelum menghapus kata. |
+| Kata depan dan imbuhan | Bedakan ?di antara? dari ?dianalisis? dan ?ke dalam? dari ?kedua?. |
+| Bentuk baku | Periksa ?analisis?, ?risiko?, ?praktik?, ?memengaruhi? dan ?efektivitas?. Jangan ubah isi kutipan langsung. |
+| Istilah dan singkatan | Catat bentuk lengkap saat pertama muncul dan gunakan padanan yang sama. Jangan terjemahkan nama perangkat atau variabel secara mekanis. |
+| Angka dan satuan | Periksa jarak angka dan satuan, konsistensi desimal, persen dan poin persentase. Jangan mengubah data mentah, kode atau DOI. |
+| Hubungan logis | Periksa rujukan ?hal ini?, pengulangan kata penghubung dan lompatan dari korelasi ke sebab. |
+
+Buat glosarium ringkas bila istilah berulang tidak konsisten. Jika penulis meminta pemeriksaan parafrasa, gunakan ../citation-integrity/SKILL.md dengan teks asal dan tunjukkan bagian yang perlu atribusi.
